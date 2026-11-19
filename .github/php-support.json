@@ -3,33 +3,26 @@
         "php": "8.6",
         "moodle": "5.3"
     },
-    "minimumPhp": "8.1",
+    "minimumPhp": "8.3",
     "phpVersions": [
-        "8.1",
-        "8.2",
         "8.3",
         "8.4",
-        "8.5"
+        "8.5",
+        "8.6"
     ],
-    "latestPhp": "8.5",
+    "latestPhp": "8.6",
     "moodleVersions": [
-        {
-            "version": "4.5",
-            "minimumPhp": "8.1",
-            "support": "lts",
-            "supportEnds": "2027-10-04"
-        },
-        {
-            "version": "5.1",
-            "minimumPhp": "8.2",
-            "support": "stable",
-            "supportEnds": "2026-10-05"
-        },
         {
             "version": "5.2",
             "minimumPhp": "8.3",
             "support": "stable",
             "supportEnds": "2027-04-19"
+        },
+        {
+            "version": "5.3",
+            "minimumPhp": "8.3",
+            "support": "lts",
+            "supportEnds": "2029-10-01"
         }
     ]
 }
