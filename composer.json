@@ -23,7 +23,7 @@
         "source": "https://github.com/cameron1729/seb-json"
     },
     "require": {
-        "php": ">=8.1"
+        "php": ">=8.3"
     },
     "require-dev": {
         "ext-simplexml": "*",
